@@ -1,0 +1,92 @@
+{
+  "api": {
+    "base_url": "https://api.groq.com/openai/v1",
+    "model": "openai/gpt-oss-20b",
+    "api_key": "pastehere",
+    "api_key_env": "GROQ_API_KEY",
+    "timeout": 30,
+    "max_retries": 4,
+    "temperature": 0.1,
+    "max_tokens": 1216,
+    "reasoning_effort": "low"
+  },
+  "language": {
+    "source": "auto",
+    "target": "Indonesian",
+    "glossary": {}
+  },
+  "capture": {
+    "region": null,
+    "monitor": 1,
+    "fps": 2.5
+  },
+  "ocr": {
+    "min_score": 0.45,
+    "min_length": 2,
+    "merge_gap": 14,
+    "det_limit_side_len": 1280,
+    "det_limit_type": "max",
+    "threads": 0,
+    "skip_patterns": [
+      "^[\\s\\d:.,%/+-]+$",
+      "^[\\W_]+$"
+    ]
+  },
+  "translate": {
+    "batch_size": 8,
+    "stability_hits": 2,
+    "ttl": 45.0,
+    "rpm": 8,
+    "max_queue": 64,
+    "retry_after_fail": 20.0
+  },
+  "overlay": {
+    "enabled": true,
+    "font": "Segoe UI",
+    "font_size": 19,
+    "text_color": "#FFFFFF",
+    "box_color": "#0B0C10CC",
+    "accent_color": "#3CE6A544",
+    "shadow_color": "#000000",
+    "padding": 6,
+    "offset_y": 3,
+    "max_width": 760,
+    "mode": "below",
+    "hud": false
+  },
+  "hotkeys": {
+    "enabled": true,
+    "toggle": "ctrl+alt+t",
+    "region": "ctrl+alt+r",
+    "overlay": "ctrl+alt+o",
+    "quit": "ctrl+alt+q",
+    "_comment": "region (default ctrl+alt+r): mode OCR = pilih area teks game; mode --voice = tandai area caption suara (tersimpan ke voice.caption_box)."
+  },
+  "voice": {
+    "device": "",
+    "samplerate": 16000,
+    "frame_ms": 30,
+    "start_ms": 90,
+    "silence_ms": 650,
+    "min_speech_ms": 350,
+    "max_segment_s": 12.0,
+    "margin_db": 10.0,
+    "floor_db": -55.0,
+    "stt_model": "base",
+    "stt_compute": "int8",
+    "stt_threads": 0,
+    "language": "en",
+    "beam_size": 1,
+    "vad_filter": true,
+    "min_chars": 2,
+    "caption_ttl": 12.0,
+    "max_captions": 4,
+    "caption_box": null,
+    "caption_gap": 6,
+    "batch_size": 3,
+    "rpm": 15,
+    "max_stt_queue": 2,
+    "retry_after_fail": 15.0,
+    "_comment": "caption_box null = otomatis bawah-tengah. Bisa diisi dengan Ctrl+Alt+R saat mode voice jalan, atau --voice --pick. Yang dipakai: left, top, width (caption menumpuk ke bawah dari tepi atas)."
+  }
+}

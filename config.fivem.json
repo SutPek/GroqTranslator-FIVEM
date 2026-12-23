@@ -1,0 +1,106 @@
+{
+  "api": {
+    "base_url": "https://api.groq.com/openai/v1",
+    "model": "qwen/qwen3.8-27b",
+    "api_key": "pastehere",
+    "api_key_env": "GROQ_API_KEY",
+    "timeout": 30,
+    "max_retries": 4,
+    "temperature": 0.1,
+    "max_tokens": 1024,
+    "reasoning_effort": "low"
+  },
+  "language": {
+    "source": "auto",
+    "target": "Indonesian",
+    "glossary": {
+      "PD": "PD",
+      "EMS": "EMS",
+      "SSRP": "SSRP",
+      "OOC": "OOC",
+      "/me": "/me",
+      "/do": "/do",
+      "LEO": "LEO"
+    }
+  },
+  "capture": {
+    "region": null,
+    "monitor": 1,
+    "fps": 3.0
+  },
+  "ocr": {
+    "min_score": 0.6,
+    "min_length": 3,
+    "merge_gap": 10,
+    "det_limit_side_len": 1280,
+    "det_limit_type": "max",
+    "threads": 0,
+    "skip_patterns": [
+      "^[\\s\\d:.,%/+-]+$",
+      "^[\\W_]+$",
+      "^\\[\\d{1,2}:\\d{2}\\]?$"
+    ]
+  },
+  "translate": {
+    "batch_size": 8,
+    "stability_hits": 2,
+    "ttl": 4.0,
+    "rpm": 8.0,
+    "max_queue": 32,
+    "retry_after_fail": 15.0
+  },
+  "overlay": {
+    "enabled": true,
+    "font": "Segoe UI",
+    "font_size": 16,
+    "text_color": "#FFFFFF",
+    "box_color": "#0B0C10E6",
+    "accent_color": "#3CE6A544",
+    "shadow_color": "#000000",
+    "padding": 4,
+    "offset_y": 2,
+    "max_width": 620,
+    "mode": "below",
+    "hud": false
+  },
+  "hotkeys": {
+    "enabled": true,
+    "toggle": "ctrl+alt+t",
+    "region": "ctrl+alt+r",
+    "overlay": "ctrl+alt+o",
+    "quit": "ctrl+alt+q",
+    "_comment": "region (default ctrl+alt+r): mode OCR = pilih area teks game; mode --voice = tandai area caption suara (tersimpan ke voice.caption_box)."
+  },
+  "voice": {
+    "device": "",
+    "samplerate": 16000,
+    "frame_ms": 30,
+    "start_ms": 90,
+    "silence_ms": 650,
+    "min_speech_ms": 350,
+    "max_segment_s": 12.0,
+    "margin_db": 10.0,
+    "floor_db": -55.0,
+    "stt_model": "base",
+    "stt_compute": "int8",
+    "stt_threads": 0,
+    "language": "en",
+    "beam_size": 1,
+    "vad_filter": true,
+    "min_chars": 2,
+    "caption_ttl": 12.0,
+    "max_captions": 4,
+    "caption_box": {
+      "left": 0,
+      "top": 0,
+      "width": 546
+    },
+    "caption_gap": 6,
+    "batch_size": 3,
+    "rpm": 20,
+    "max_stt_queue": 2,
+    "retry_after_fail": 15.0,
+    "_comment": "caption_box null = otomatis bawah-tengah. Bisa diisi dengan Ctrl+Alt+R saat mode voice jalan, atau --voice --pick. Yang dipakai: left, top, width (caption menumpuk ke bawah dari tepi atas)."
+  },
+  "_comment": "Preset FiveM: chat/NUI ada di kiri-atas, font 12-16 px, baris memudar setelah ~8 s. OCR: python main.py --config config.fivem.json  (pilih area chat sekali dengan --pick). Suara: python main.py --config config.fivem.json --voice (caption dari audio FiveM). Tandai area caption suara dengan Ctrl+Alt+R saat mode voice jalan (atau --voice --pick)."
+}
