@@ -1,0 +1,2 @@
+# GroqTranslator-FIVEM
+nothing happen
