@@ -1,0 +1,5 @@
+Quest: Defeat the enemy commander
+Hint: Press [E] to open the chest
+Reward: 250 gold coins
+Reward: 250 gold coins
+Settings

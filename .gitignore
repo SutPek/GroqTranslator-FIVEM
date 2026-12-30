@@ -1,0 +1,20 @@
+# Build / distribution artefacts (never commit releases; attach the zip in GitHub Releases)
+dist/
+build/
+private/
+
+# Local runtime data
+cache/
+logs/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local working config: may contain the user's API key and capture region.
+# config.fivem.json is the clean preset and stays tracked.
+config.json
+
+# Archives and temp files
+*.zip
+*.rar
+*.tmp
