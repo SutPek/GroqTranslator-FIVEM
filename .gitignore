@@ -10,9 +10,8 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Local working config: may contain the user's API key and capture region.
-# config.fivem.json is the clean preset and stays tracked.
-config.json
+# config.json and config.fivem.json are tracked as clean templates: no API key,
+# no capture region, no caption box. Never commit a config that contains a key.
 
 # Archives and temp files
 *.zip
